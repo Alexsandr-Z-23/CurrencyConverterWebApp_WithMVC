@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Time</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<div class="container">
+    <header>
+        <nav>
+            <a th:href="@{/}">Home</a>
+            <a th:href="@{/converter}">Converter</a>
+            <a th:href="@{/api}">API</a>
+        </nav>
+    </header>
+
+    <div class="card">
+        <h1>Current Time</h1>
+
+        <div style="text-align: center; padding: 2rem;">
+            <p style="font-size: 2rem; color: #667eea; font-weight: bold;">
+                [[${nowTime}]]
+            </p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

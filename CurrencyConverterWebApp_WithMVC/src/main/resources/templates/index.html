@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CurrencyConverterWebApp</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <h1>Welcome to Currency Converter Web Application!</h1>
+
+        <nav>
+            <a th:href="@{/converter}">Currency Converter</a>
+            <a th:href="@{/time}">Current Time</a>
+            <a th:href="@{/api}">API Status</a>
+        </nav>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <p>Convert currencies with real-time exchange rates</p>
+            <p>Simple and intuitive interface</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

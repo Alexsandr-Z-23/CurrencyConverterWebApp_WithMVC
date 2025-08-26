@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Error - CurrencyConverterWebApp</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<div class="container">
+    <div class="error-container">
+        <h1 th:text="${errorTitle}">Error</h1>
+        <p th:text="${errorMessage}">An unexpected error occurred</p>
+        <p th:if="${statusCode != null}" class="status-code">
+            Status code: <span th:text="${statusCode}"></span>
+        </p>
+        <a th:href="@{/}" class="home-link">Go to Home Page</a>
+    </div>
+</div>
+</body>
+</html>
